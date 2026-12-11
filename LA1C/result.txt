@@ -1,0 +1,24 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: MUHAMMAD YUSUF BIN JAMALUDDIN DIT2C
+
+Part     | What changed with Bootstrap        | Classes that did it
+Buttons  |                                    |
+Card     |                                    |
+Table    |                                    |
+Grid     |                                    |
+Navbar   |                                    |
+Alert    |                                    |
+Modal    |                                    |
+
+At phone width (375 px):
+- Plain blocks     :
+- Bootstrap blocks :
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+-
+
+Which classes made the biggest difference, and why?
+-
+
+One situation where Bootstrap might not be the best choice:
+-
